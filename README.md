@@ -1,3 +1,5 @@
+[![Axis Agent Tools MCP connector](https://glama.ai/mcp/connectors/io.github.LeakLive/axis-agent-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.LeakLive/axis-agent-tools)
+
 # Axis Agent Tools
 
 Three pay-per-event tools an AI agent can call directly: bulk email
