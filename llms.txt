@@ -1,0 +1,6 @@
+# Axis Agent Tools
+Pay-per-event tools for AI agents. MCP URL: https://mcp.apify.com/?tools=actors,docs,coppery_pochard/bulk-email-verifier,coppery_pochard/fda-recall-new-items,coppery_pochard/cpsc-recall-new-items
+- bulk-email-verifier: $0.49 per 1000 emails checked, duplicates free
+- fda-recall-new-items: $5 per 1000 new items, empty run free
+- cpsc-recall-new-items: $5 per 1000 new items, empty run free
+Pay with Apify account, x402 USDC, Skyfire, or AGI token. Cap runs with maxTotalChargeUsd.
